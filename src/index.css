@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #0B0C0E;
+  --bg-panel: #121418;
+  --bg-control: #1A1D24;
+  --bg-control-hover: #222630;
+  --border-hairline: rgba(255, 255, 255, 0.07);
+  --border-active: rgba(255, 255, 255, 0.16);
+  --text-primary: #F3F4F6;
+  --text-secondary: #8B92A0;
+  --text-muted: #525866;
+  --accent-primary: #F59E0B;
+  --accent-primary-hover: #D97706;
+  --status-ready: #10B981;
+  --status-danger: #EF4444;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--border-hairline);
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+    color: var(--text-primary);
+  }
+}
+
+.tabular-nums-mono {
+  font-family: 'JetBrains Mono', 'Cascadia Code', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.section-header {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+/* Dense flat NLE scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Flat Obsidian NLE inline timeline zoom slider */
+.timeline-zoom-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--bg-control);
+  border: 1px solid var(--border-hairline);
+  outline: none;
+  cursor: pointer;
+}
+
+.timeline-zoom-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--accent-primary);
+  border: 1px solid var(--bg-canvas);
+  cursor: pointer;
+  transition: background-color 100ms ease-out;
+}
+
+.timeline-zoom-slider::-webkit-slider-thumb:hover {
+  background: var(--accent-primary-hover);
+}
+
+.timeline-zoom-slider::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--accent-primary);
+  border: 1px solid var(--bg-canvas);
+  cursor: pointer;
+  transition: background-color 100ms ease-out;
+}
+
+.timeline-zoom-slider::-moz-range-thumb:hover {
+  background: var(--accent-primary-hover);
+}

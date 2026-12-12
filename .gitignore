@@ -1,0 +1,21 @@
+﻿# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build Outputs
+dist/
+src-tauri/target/
+*.tsbuildinfo
+
+# Local Media, Models & Project Temp Files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.onnx
+*.bin
+.DS_Store
+Thumbs.db
